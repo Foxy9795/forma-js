@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@jitl/quickjs-singlefile-cjs-release-sync": "^0.32.0",
+    "cannon-es": "^0.20.0",
+    "d3-dispatch": "^2.0.0",
+    "d3-force": "^2.1.1",
+    "d3-quadtree": "^2.0.0",
+    "d3-timer": "^2.0.0",
+    "esbuild": "^0.28.2",
+    "matter-js": "^0.20.0",
+    "polyhedra": "^1.0.0",
+    "quickjs-emscripten": "^0.32.0",
+    "three": "^0.188.0"
+  }
+}
